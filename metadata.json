@@ -1,0 +1,6 @@
+{
+  "name": "Nogod Health Seba",
+  "description": "Instant healthcare platform in Bangladesh for verified doctor consultations, medicine delivery, home lab tests, emergency ambulance dispatch, and personal health records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
